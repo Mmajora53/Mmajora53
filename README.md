@@ -2,11 +2,11 @@
 
 Specialising in computer vision and deep learning, I am pursuing a Master’s degree in Vision and Machine Intelligence (VMI) at Université Paris Cité, in Paris.
 
-### Purpose :
+## Purpose :
 
 **Objective :** a 4- to 6-months internship starting in February 2027.
 
-### Explore my portfolio
+## Explore my portfolio
 
 **Portfolio:** [mmajora53.github.io/portfolio](https://mmajora53.github.io/portfolio/)
 
